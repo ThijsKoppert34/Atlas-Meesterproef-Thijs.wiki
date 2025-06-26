@@ -17,7 +17,7 @@ Voor het aanvullen van de meesterproef heb ik een hoop dingen veranderd. Ik heb 
 ## Navigatie & Paginastructuur
 
 - De knoppen *Straten* en *Verhalen* rechtsboven vervangen door een nieuwe **Over ons**-pagina:
-  - Bevat uitleg over de opdracht
+  - Wat houdt het 4mei comite in en wat doen ze
   - Contactmogelijkheid toegevoegd
 - Toegevoegd op verschillende pagina’s:
   - `Ga terug naar home`-knop op straatpagina's, generieke verhalen en gedetailleerde verhalen
